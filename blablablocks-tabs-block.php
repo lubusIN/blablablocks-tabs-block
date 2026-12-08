@@ -2,8 +2,9 @@
 
 /**
  * Plugin Name:			BlaBlaBlocks Tabs Block
+ * Plugin URI:			https://lubus.in/blablablocks-tabs-block
  * Description:			Tabs Block is a WordPress plugin built specifically for the Block Editor, allowing you to create responsive tabs effortlessly.
- * Version:				1.1.5
+ * Version:				1.1.6
  * Requires at least:	6.6
  * Requires PHP:		7.4
  * Author:				Lubus
