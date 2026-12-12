@@ -67,7 +67,7 @@ npm run serve
 > [!NOTE]
 > Refer to `package.json` for additional available npm commands.
 >
-> ## Support
+## Support
 
 This is an open-source project built and maintained by [LUBUS](https://lubus.in) in our own time alongside client work. We respond when we can, and clear, reproducible reports get the fastest answers.
 
